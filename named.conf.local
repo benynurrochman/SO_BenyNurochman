@@ -1,0 +1,7 @@
+zone "a11202516313.local" {
+    type master;
+    file "/etc/bind/db.a11202516313.local";
+};//
+// Do any local configuration here
+//
+

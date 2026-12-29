@@ -1,0 +1,13 @@
+[DEFAULT]
+bantime = 10m
+findtime = 10m
+maxretry = 5
+
+[sshd]
+enabled = true
+backend = systemd
+
+[vsftpd]
+enabled = true
+logpath = /var/log/vsftpd.log
+backend = auto

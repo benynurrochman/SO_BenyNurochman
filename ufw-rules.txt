@@ -1,0 +1,13 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    192.168.63.0/24           
+53                         ALLOW IN    192.168.63.0/24           
+80/tcp                     ALLOW IN    192.168.63.0/24           
+21/tcp                     ALLOW IN    192.168.63.0/24           
+40000:40100/tcp            ALLOW IN    192.168.63.0/24           
+
